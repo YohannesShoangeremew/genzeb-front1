@@ -37,7 +37,7 @@ export function Login() {
             B
           </div>
           <div>
-            <div className="font-bold text-txt">EDL Bingo</div>
+            <div className="font-bold text-txt">Genzeb Bingo</div>
             <div className="text-xs text-txt-3">Operations</div>
           </div>
         </div>
