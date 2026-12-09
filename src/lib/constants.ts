@@ -31,8 +31,8 @@ export const PAYMENT_ACCOUNTS: Record<
   { number: string; name: string }
 > = {
   Telebirr: {
-    number: import.meta.env.VITE_TELEBIRR_NUMBER ?? "0966114511",
-    name: import.meta.env.VITE_PAYMENT_NAME ?? "Tigist",
+    number: import.meta.env.VITE_TELEBIRR_NUMBER ?? "0912978030",
+    name: import.meta.env.VITE_PAYMENT_NAME ?? "Yohannes",
   },
   // Keep these numbers in sync with the backend's VERIFY_CBEBIRR_ACCOUNT /
   // VERIFY_MPESA_ACCOUNT (render.yaml) — the verifier only auto-approves
